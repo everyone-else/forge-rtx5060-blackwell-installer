@@ -11,20 +11,6 @@ This installer exists because every mainstream Stable Diffusion UI breaks on Bla
 
 **Tested on:** RTX 5060 8GB · Windows 11 24H2 · Driver 576.52 · CUDA 12.9
 
----
-
-## What Does NOT Work (and Why)
-
-Before you waste time like we did:
-
-| Tool | Status | Reason |
-|---|---|---|
-| **SD.Next** | ❌ Broken | Python 3.13 + diffusers/transformers version conflicts with SD 1.5. CLIPTextModel error. Unfixable without full rebuild. |
-| **AUTOMATIC1111** | ❌ Broken | Original maintainer gone. Blackwell patch release download is dead. |
-| **ComfyUI** | ⚠️ Excluded | Known install conflicts on some systems. Not included here. |
-| **Forge WebUI** | ✅ Works | With PyTorch cu129 upgrade. This is what this installer does. |
-
----
 
 ## Prerequisites — Do These First
 
@@ -58,7 +44,7 @@ Models: 2GB+ each
 
 ## Installation
 
-1. Download `forge_rtx5060_installer.bat`
+1. Download `forge_rtx5060_installer.bat` * click forge_rtx5060_installer.bat → Raw → Save as to download.
 2. Right-click it → **Run as administrator**
 3. When Windows Defender SmartScreen appears, click **More info → Run anyway** (standard false positive for unsigned batch files)
 4. Follow the prompts — the installer will:
